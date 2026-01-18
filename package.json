@@ -1,0 +1,22 @@
+{
+  "name": "ci-push-sdk",
+  "version": "1.0.0",
+  "description": "Lightweight GitHub file push SDK for CI workflows",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "github",
+    "api",
+    "push",
+    "ci",
+    "file-upload",
+    "nodejs"
+  ],
+  "author": "CI-Push",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
